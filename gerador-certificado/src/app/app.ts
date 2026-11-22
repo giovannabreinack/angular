@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Navbar } from './_components/navbar/navbar';
+import { primaryButton } from './_components/primary-button/primary-button';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [Navbar, primaryButton],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
