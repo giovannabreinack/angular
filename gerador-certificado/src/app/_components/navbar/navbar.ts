@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   styleUrl: './navbar.css',
   templateUrl: './navbar.html',
 })
-export class Navbar {}
+export class Navbar  implements OnInit {
+  ngOnInit(): void {
+    // quando referenciar algo da sua classe no ngOnInit sempre usar o this. com o nome da função, variavel ou atributos do component
+    //this.mensagem();
+  }
+}
+
+
